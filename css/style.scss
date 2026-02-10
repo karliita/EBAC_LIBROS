@@ -5,7 +5,7 @@ $font-family:"Montserrat", sans-serif;
 $font-family-btn:"Gravitas One", serif;
 $color-font:#C22B1D;
 $color-linea:#323131;
-$gap:$gap;
+$gap:10px;
 @mixin flexbox{
     display: flex;
     justify-content: start;
@@ -75,6 +75,7 @@ hr.linea{
 main{
     h2{
         @extend %subtitle;
+        color: $color-font;
     }
     article{
         &:first-child{
@@ -87,6 +88,7 @@ main{
         &.galery{
             h2 { 
                 @extend %subtitle;
+                
             }
             h3 {
                 margin-left: 2%;
@@ -116,6 +118,9 @@ main{
              border: 1px solid $white;
             input{
                 @extend %button;
+            }
+            h4{
+                color: $color-font;
             }
         }
        }
@@ -151,4 +156,6 @@ article{
         gap: $gap;
     }
 }
+
+
 

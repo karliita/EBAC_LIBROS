@@ -56,6 +56,9 @@ header section nav a.header__link--active {
   color: #C22B1D;
 }
 
+main h2 {
+  color: #C22B1D;
+}
 main article:first-child {
   display: flex;
   justify-content: start;
@@ -90,6 +93,10 @@ main article.news section {
   justify-content: center;
   border: 1px solid #fff;
 }
+main article.news section h4 {
+  color: #C22B1D;
+}
+
 footer {
   display: flex;
   justify-content: space-between;
