@@ -1,0 +1,111 @@
+hr.linea, header .header__linea {
+  height: 1px;
+  background-color: #323131;
+  border-style: dotted;
+  width: 100%;
+}
+
+section h2, main article.galery h2, main h2 {
+  font-size: 1.5rem;
+  text-decoration: underline;
+  text-decoration-color: #fff;
+  text-decoration-line: dotted;
+  margin-left: 2%;
+}
+
+section input, main article.news section input {
+  text-transform: uppercase;
+  background-color: #C22B1D;
+  color: #fff;
+  font-family: "Gravitas One", serif;
+}
+
+* {
+  background-color: #353736;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(1rem, 1.3vw, 3rem);
+  font-style: normal;
+}
+
+header {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-direction: column;
+}
+header h1 {
+  font-size: 3.5rem;
+  color: #C22B1D;
+}
+header section {
+  display: flex;
+  gap: 20px;
+}
+header section nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 2%;
+}
+header section nav a {
+  text-decoration: none;
+  color: #fff;
+}
+header section nav a.header__link--active {
+  color: #C22B1D;
+}
+
+main article:first-child {
+  display: flex;
+  justify-content: start;
+  justify-content: center;
+}
+main article:first-child img {
+  width: 100%;
+}
+main article.galery h3 {
+  margin-left: 2%;
+}
+main article.galery div {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 10px;
+}
+main article.news {
+  display: grid;
+  justify-content: space-around;
+  align-content: stretch;
+  /* grid-template-columns: repeat(3, 1fr); */
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 10px;
+}
+main article.news section {
+  display: grid;
+  align-content: flex-end;
+  align-items: center;
+  justify-items: center;
+  justify-content: center;
+  border: 1px solid #fff;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+}
+
+section.biografia {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 10px;
+}
+article.bibliografia {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-content: center;
+  justify-items: center;
+  gap: 10px;
+}/*# sourceMappingURL=style.css.map */
